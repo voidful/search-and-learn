@@ -13,6 +13,8 @@ Recipes to enhance LLM capabilities by scaling inference-time compute. Name insp
 
 > One thing that should be learned from the bitter lesson is the great power of general purpose methods, of methods that continue to scale with increased computation even as the available computation becomes very great. The two methods that seem to scale arbitrarily in this way are _**search**_ and _**learning**_.
 
+To compare two [recipes](recipes), use the same prompts, model revision and total generation budget. Record candidate counts and the final selection for each prompt so that the effect of selection can be checked separately from generation. [Scripts](scripts) · [Source](src) · [Tests](tests) · [Project metadata](pyproject.toml)
+
 ## What is this?
 
 Over the last few years, the scaling of _**train-time compute**_ has dominated the progress of LLMs. Although this paradigm has proven to be remarkably effective, the resources needed to pretrain ever larger models are becoming prohibitively expensive, with billion-dollar clusters already on the horizon. This trend has sparked significant interest in a complementary approach: _**test-time compute scaling.**_ Rather than relying on ever-larger pretraining budgets, test-time methods use dynamic inference strategies that allow models to “think longer” on harder problems. A prominent example is OpenAI’s o1 model, which shows consistent improvement on difficult math and coding problems as one increases the amount of test-time compute.
